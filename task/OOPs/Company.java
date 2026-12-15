@@ -4,13 +4,13 @@ class Employee{
     }
 }
 
-class Manager{
+class Manager extends Employee{
     public void calculatesalary(double amount){
         System.out.println("Manager salary is "+amount);
     }
 }
 
-class Developer{
+class Developer extends Employee{
     public void calculatesalary(double amount){
         System.out.println("Developer salary is "+amount);
     }
@@ -18,6 +18,11 @@ class Developer{
 
 public class Company {
     public static void main(String[] args) {
-        
+        Manager m = new Manager();
+        m.calculatesalary(35000.00);
+
+        Developer c = new Developer();
+        c.calculatesalary(25000.00);
     }
+
 }
